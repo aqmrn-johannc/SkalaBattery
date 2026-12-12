@@ -6,7 +6,7 @@ Built for phones where tools like DevCheck show the cycle count but leave batter
 
 ## Download
 
-Grab `SkalaBattery-0.1.0.apk` from the [Releases](../../releases) page and open it on the phone. Android will ask you to allow installing from that app (browser, Telegram, Files…) the first time.
+Grab `SkalaBattery-0.1.1.apk` from the [Releases](../../releases) page and open it on the phone. Android will ask you to allow installing from that app (browser, Telegram, Files…) the first time.
 
 Requires Android 9 or newer. Cycle count needs Android 14+.
 
